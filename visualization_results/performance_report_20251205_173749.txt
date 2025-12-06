@@ -1,0 +1,38 @@
+============================================================
+PyTorch Training Performance Analysis Report
+============================================================
+
+Generated: 2025-12-05 17:37:52
+
+BASELINE CONFIGURATION:
+----------------------------------------
+  Batch Size:       64
+  Num Workers:      0
+  Pin Memory:       False
+  Mixed Precision:  False (FP32)
+
+OPTIMIZED CONFIGURATION:
+----------------------------------------
+  Batch Size:       128
+  Num Workers:      4
+  Pin Memory:       True
+  Mixed Precision:  True (FP16)
+
+PERFORMANCE RESULTS:
+----------------------------------------
+  Baseline Time:     27.71 seconds
+  Optimized Time:    8.20 seconds
+  Time Reduction:    70.4%
+
+  Baseline Throughput:   1805 images/second
+  Optimized Throughput:  6097 images/second
+  Overall Speedup:       3.38x
+
+KEY OPTIMIZATIONS:
+----------------------------------------
+  1. Increased batch size for better GPU utilization
+  2. Multi-process data loading (num_workers=4)
+  3. Pinned memory for faster CPU-GPU transfer
+  4. Mixed precision training (FP16) for speedup
+
+============================================================
